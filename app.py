@@ -3,7 +3,7 @@ import pandas as pd
 
 # 設定網頁標題
 st.set_page_config(page_title="CSV Sorter", page_icon="📊")
-st.title("📊 CSV 資料整理神器")
+st.title("📊 CSV Sorter")
 st.write("上傳你的 CSV 檔案，使用 Pandas 強大的分組與聚合功能來整理資料！")
 
 # 1. 檔案上傳區塊
